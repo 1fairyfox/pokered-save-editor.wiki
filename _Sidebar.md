@@ -1,2 +1,3 @@
-[[Home]]<br>
+[[Home]]
+---------------------
 [[How does it work?]]
